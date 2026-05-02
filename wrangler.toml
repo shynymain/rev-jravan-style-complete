@@ -1,0 +1,8 @@
+name = "rev-jravan-style-complete"
+main = "worker.js"
+compatibility_date = "2026-05-02"
+
+# 任意: KVを使う場合は CloudflareでREV_RACESを作成し、idを入れてください。
+# [[kv_namespaces]]
+# binding = "REV_RACES"
+# id = "YOUR_KV_NAMESPACE_ID"
